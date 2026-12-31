@@ -8,7 +8,8 @@
 let students = [
     { id: 1, name: "ayush", marks: 100 },
     { id: 2, name: "harshit", marks: 90 },
-    { id: 3, name: "arjun", marks: 20 }
+    { id: 3, name: "arjun", marks: 20 },
+    { id: 3, name: "Amit", marks: 58 }
 ];
 
 let nextId = 3;
